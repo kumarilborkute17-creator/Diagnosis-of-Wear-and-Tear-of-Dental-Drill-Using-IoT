@@ -1,0 +1,2 @@
+# Diagnosis-of-Wear-and-Tear-of-Dental-Drill-Using-IoT
+## Description  An **IoT-based system for diagnosing wear and tear in dental drill bits**. The system monitors the drill's operating condition to detect signs of wear before a damaged bit is used in dental procedures. This helps reduce the risk of drill-bit failure or getting stuck during treatment and supports timely maintenance or replacement.
